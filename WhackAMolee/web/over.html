@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whack a Molee</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Whack a Molee</h1>
+    <section class="card">
+      <h2>Time's up!</h2>
+      <p class="big">{{SCORE}}</p>
+      <p>Hits: <strong>{{HITS}}</strong> &middot; Misses: <strong>{{MISSES}}</strong> &middot; Accuracy: <strong>{{ACCURACY}}%</strong></p>
+      <p class="best">High score: <strong>{{BEST}}</strong></p>
+      <nav>
+        <a class="btn" href="/start?level={{LEVEL}}">Play again</a>
+        <a class="btn alt" href="/menu">Main menu</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

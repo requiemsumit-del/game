@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="{{REFRESH}};url=/">
+  <title>Whack a Molee</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Whack a Molee</h1>
+    <div class="stats">
+      <div>Score <strong>{{SCORE}}</strong></div>
+      <div>Time <strong>{{TIME}}s</strong></div>
+      <div>Misses <strong>{{MISSES}}</strong></div>
+      <div>Level <strong>{{LEVEL}}</strong></div>
+    </div>
+    <div class="timer"><span style="animation-delay:-{{ELAPSED}}ms"></span></div>
+    <div class="board">
+{{BOARD}}    </div>
+    <p><a class="link" href="/menu">Quit to menu</a></p>
+  </main>
+</body>
+</html>

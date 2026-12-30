@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  background: linear-gradient(#8fd3ff 0%, #d9f2ff 30%, #7ac74f 30%, #4e9a32 100%) fixed;
+  color: #3b2414;
+  min-height: 100vh;
+  text-align: center;
+  user-select: none;
+}
+main { width: min(94vw, 560px); margin: 0 auto; padding: 16px 0; }
+h1 { font-size: clamp(30px, 8vw, 48px); color: #6b3d1e; text-shadow: 3px 3px 0 #ffe27a; margin-bottom: 12px; }
+
+.card { background: #fff8e7; border: 5px solid #6b3d1e; border-radius: 20px; padding: 24px; }
+.card p { margin: 10px 0; font-size: 18px; }
+.big { font-size: 72px !important; font-weight: bold; color: #d9480f; }
+nav { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 18px 0 6px; }
+.btn { background: #ff9f1c; color: #3b2414; padding: 12px 26px; border-radius: 40px; font-weight: bold;
+       font-size: 20px; text-decoration: none; box-shadow: 0 5px 0 #a85d00; }
+.btn:hover { background: #ffb74d; }
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 #a85d00; }
+.btn.alt { background: #cde9a8; box-shadow: 0 5px 0 #5c8a2e; }
+.link { color: #fff; font-weight: bold; }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.stats div { background: #fff8e7; border: 3px solid #6b3d1e; border-radius: 12px; padding: 6px; font-size: 13px; }
+.stats strong { display: block; font-size: 22px; }
+
+.timer { height: 14px; background: #fff8e7; border: 3px solid #6b3d1e; border-radius: 10px; margin: 10px 0; overflow: hidden; }
+.timer span { display: block; height: 100%; background: #d9480f; transform-origin: left; animation: drain 30s linear forwards; }
+@keyframes drain { to { transform: scaleX(0); } }
+
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px;
+         background: #8a5a2b; border: 5px solid #6b3d1e; border-radius: 20px; padding: 14px; cursor: crosshair; }
+.hole { display: block; aspect-ratio: 1; position: relative; }
+.pit { position: absolute; left: 4%; right: 4%; bottom: 8%; height: 82%; overflow: hidden;
+       border-radius: 0 0 50% 50% / 0 0 30% 30%; }
+.pit::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%;
+               background: #2b1608; border-radius: 50%; }
+
+.mole { position: absolute; left: 20%; width: 60%; height: 78%; bottom: 12%; background: #a0673f;
+        border: 3px solid #4a2a12; border-radius: 50% 50% 22% 22%; animation: pop .18s ease-out both; }
+@keyframes pop { from { transform: translateY(100%); } to { transform: translateY(0); } }
+.eye { position: absolute; top: 26%; width: 13%; height: 13%; background: #111; border-radius: 50%; }
+.eye.l { left: 24%; }
+.eye.r { right: 24%; }
+.nose { position: absolute; top: 44%; left: 36%; width: 28%; height: 17%; background: #ff8fa3; border-radius: 50%; }
+.mole.hit { animation: none; transform: translateY(18%); background: #c4875a; }
+.mole.hit .eye { height: 4%; top: 31%; width: 18%; }
+.bonk { position: absolute; top: 2%; left: 0; right: 0; color: #fff; background: #d9480f;
+        border-radius: 20px; font-size: clamp(11px, 3vw, 17px); padding: 3px; }
+
+.mole.demo { position: relative; display: block; left: 0; bottom: 0; width: 90px; height: 100px; margin: 0 auto; }
